@@ -1,9 +1,9 @@
 module github.com/pddg/go-sample-todo
 
-go 1.24.0
+go 1.25.0
 
 require (
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/jmoiron/sqlx v1.4.0
 )
 
